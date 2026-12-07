@@ -28,3 +28,5 @@ Given a telemetry log `"2983741"` and a monitoring window size of `3`:
 ```bash
 git clone [https://github.com/HanitaAbHamid/devops-cpu-burst-monitor-hanita.git](https://github.com/HanitaAbHamid/devops-cpu-burst-monitor-hanita.git)
 cd devops-cpu-burst-monitor-hanita
+chmod +x devops_log_monitor.py
+./devops_log_monitor.py
